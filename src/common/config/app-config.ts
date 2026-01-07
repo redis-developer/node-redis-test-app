@@ -145,6 +145,7 @@ export const AppConfigSchema = z.object({
     }),
     clientOptions: RedisClientOptions,
     clusterClientOptions: z.object({
+      RESP: z.union([z.literal(2), z.literal(3)]).optional(),
       minimizeConnections: z.boolean().optional(),
       useReplicas: z.boolean().optional(),
       maxCommandRedirections: z.number().optional(),

@@ -49,7 +49,10 @@ export class RedisClientFactory {
         ? createCluster({
             rootNodes: [
               {
-                url: `redis://${this.appConfig.runner.redis.host}:${this.appConfig.runner.redis.port}`,
+                socket: {
+                  host: this.appConfig.runner.redis.host,
+                  port: this.appConfig.runner.redis.port,
+                },
               },
             ],
             defaults: this.clientConfig,
