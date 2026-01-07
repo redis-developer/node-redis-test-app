@@ -75,6 +75,7 @@ runner:
 
   # Cluster client options (for cluster mode)
   clusterClientOptions:
-    minimizeConnections: true # Minimize number of connections
+    RESP: 3
+    minimizeConnections: false # Minimize number of connections
     useReplicas: false # Use replica nodes for read commands
     maxCommandRedirections: 16 # Maximum number of command redirections

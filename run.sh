@@ -14,7 +14,7 @@ APP_NAME=${APP_NAME-"node-redis-test"}
 VERSION=${VERSION-"1.0.0"}
 REPO_URL=${REPO_URL:-"https://github.com/nkaradzhov/node-redis.git"}
 REPO_BRANCH=${REPO_BRANCH:-"hitless-upgrades"}
-REDIS_DEBUG_MAINTENANCE=${REDIS_DEBUG_MAINTENANCE:-false}
+REDIS_DEBUG_MAINTENANCE=${REDIS_DEBUG_MAINTENANCE:-0}
 REPO_COMMIT=${REPO_COMMIT}
 
 # Function to display usage

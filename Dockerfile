@@ -20,7 +20,7 @@ RUN if [ -n "$REPO_URL" ]; then \
         git clone --branch "$REPO_BRANCH" --single-branch "$REPO_URL" node-redis && \
         cd node-redis && \
         if [ -n "$REPO_COMMIT" ]; then git checkout "$REPO_COMMIT"; fi && \
-        npm ci --include=dev && \
+        npm i && \
         NODE_OPTIONS="--max-old-space-size=4096" npm run build; \
     fi
 
